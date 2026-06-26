@@ -1,0 +1,11 @@
+# Environments
+.venv/
+__pycache__/
+
+# Databases
+*.db
+*.sqlite3
+health_tracker.db
+
+# OS generated files
+.DS_Store
